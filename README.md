@@ -1,4 +1,4 @@
-##Multiple Sequence Alignment 
+## Multiple Sequence Alignment 
 
 code for **Multiple_sequence_alignemnt.py** and **NW_Part1.py** were not written by me and are provided only as context
 
